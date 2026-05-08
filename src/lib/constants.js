@@ -1,0 +1,5 @@
+export const siteName = 'Haritha Nallamilli'
+export const role = 'Frontend Developer'
+export const email = '23p31a12b0@acet.ac.in'
+export const githubUrl = 'https://github.com/N-Haritha16'
+export const linkedinUrl = 'https://www.linkedin.com/in/haritha-nallamilli-930811361/'
